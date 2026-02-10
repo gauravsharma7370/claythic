@@ -1,8 +1,10 @@
+import product from "../assets/product.png"
+
 function Home() {
     return (
         <div>
             <div className="slider">
-                <h1 style={{ color: "#C1864F", textTransform: "uppercase" }}>
+                <h1 style={{ color: "white", textTransform: "uppercase" }}>
                     Welcome, Claythic Soap
                 </h1>
             </div>
@@ -38,7 +40,7 @@ function Home() {
 
             <div className="product-wrapper">
                 <div className="first-product">
-                    <img src="src/assets/product.png" style={{width:"100%"}}/>
+                    <img src={product} style={{width:"100%"}}/>
                     <div className="product-des">
                        <p>Product Description:</p>
                     <button>Order Now</button>
@@ -46,14 +48,14 @@ function Home() {
                    
                 </div>
                 <div className="second-product">
-                    <img src="src/assets/product.png" style={{width:"100%"}}/>
+                    <img src={product} style={{width:"100%"}}/>
                     <div className="product-des">
                        <p>Product Description:</p>
                     <button>Order Now</button>
                     </div>
                 </div>
                 <div className="third-product">
-                    <img src="src/assets/product.png" style={{width:"100%"}}/>
+                    <img src={product} style={{width:"100%"}}/>
                     <div className="product-des">
                        <p>Product Description:</p>
                     <button>Order Now</button>
@@ -61,7 +63,7 @@ function Home() {
 
                 </div>
                 <div className="four-product">
-                    <img src="src/assets/product.png" style={{width:"100%"}}/>
+                    <img src={product} style={{width:"100%"}}/>
                     <div className="product-des">
                        <p>Product Description:</p>
                     <button>Order Now</button>

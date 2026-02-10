@@ -44,6 +44,7 @@ input:focus, select:focus, textarea:focus {
     justify-content: center;
     align-items: center;
     background-size: contain;
+    background-repeat: no-repeat;
 }
 .text-center-view{
     color:white;
