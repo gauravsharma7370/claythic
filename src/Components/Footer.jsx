@@ -1,5 +1,5 @@
 import "../assets/style/footer.css";
-import logo from "../assets/logo-claythic.jpeg";
+import logo from "../assets/logo-claythic.png";
 
 
 function Footer()

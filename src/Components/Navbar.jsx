@@ -1,5 +1,5 @@
 import {Link} from "react-router-dom";
-import logo from "../assets/logo-claythic.jpeg";
+import logo from "../assets/logo-claythic.png";
 import "../assets/style/navbar.css";
 
 function Navbar()

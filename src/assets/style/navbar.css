@@ -43,7 +43,7 @@ input:focus, select:focus, textarea:focus {
     display: flex;
     justify-content: center;
     align-items: center;
-    background-size: contain;
+    background-size: cover;
     background-repeat: no-repeat;
 }
 .text-center-view{
@@ -91,6 +91,7 @@ input:focus, select:focus, textarea:focus {
   color: white;
     margin-bottom: 10px;
 }
+.circle-wrapper h1{font-size: 1.5rem;}
 .singleproduct:hover{
   background: white;
   color: #C1864F;
